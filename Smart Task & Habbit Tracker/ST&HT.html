@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Task & Habit Tracker ✨</title>
+    <link rel="stylesheet" href="ST&HT.css">
+</head>
+
+<body>
+
+    <div class="main-box">
+
+        <h2 class="heading">Smart Task & Habit Tracker ✨</h2>
+
+        <!-- Task Stats -->
+        <div class="show-box">
+            <p id="total">Total: 0</p>
+            <p id="done">Completed: 0</p>
+            <p id="wait">Pending: 0</p>
+            <p id="late">Overdue: 0</p>
+        </div>
+
+        <!-- Add Box -->
+        <div class="add-box">
+            <input id="title" type="text" placeholder="Task Title">
+            <input id="desc" type="text" placeholder="Task Description">
+            <input id="cat" type="text" placeholder="Category">
+            <input id="date" type="date">
+            <button id="btnAdd">Add Task</button>
+        </div>
+
+        <!-- Search + Filter -->
+        <div class="search-box">
+            <input id="find" type="text" placeholder="Search">
+            <select id="filter">
+                <option value="all">All</option>
+                <option value="complete">Completed</option>
+                <option value="pending">Pending</option>
+                <option value="overdue">Overdue</option>
+            </select>
+        </div>
+
+        <!-- Task Cards -->
+        <div id="taskList"></div>
+
+    </div>
+
+    <script src="./ST&HT.js"></script>
+</body>
+
+</html>
